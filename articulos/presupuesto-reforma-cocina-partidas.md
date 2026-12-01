@@ -82,4 +82,4 @@ Solo si los compras tú. Si los compra el cliente, escribe en el presupuesto que
 
 Por metro cuadrado de pared alicatada. Con el criterio habitual, se descuentan solo los huecos grandes, como una ventana amplia. Escribe qué criterio usas.
 
-Te lo dejamos funcionando: [regístrate](/articulos/como-darse-de-alta-en-modernerp/) y elige tu cita. Sin coste para los 15 primeros clientes, mientras queden plazas.
+Regístrate y pruébalo gratis un mes, sin tarjeta (planes Fotos y Básico). Con una configuración guiada, paso a paso. [Cómo darse de alta](/articulos/como-darse-de-alta-en-modernerp/).

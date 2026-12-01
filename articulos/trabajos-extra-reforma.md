@@ -82,4 +82,4 @@ Parar, enseñárselo al cliente, explicar qué hay que hacer y cuánto cuesta, y
 
 Sí. Uno de 45 € parece poco, pero cinco en cada obra son más de 200 €. Si decides regalar alguno, que salga en el anexo con precio 0 €: el cliente ve que se lo regalas.
 
-Te lo dejamos funcionando: [regístrate](/articulos/como-darse-de-alta-en-modernerp/) y elige tu cita. Sin coste para los 15 primeros clientes, mientras queden plazas.
+Regístrate y pruébalo gratis un mes, sin tarjeta (planes Fotos y Básico). Con una configuración guiada, paso a paso. [Cómo darse de alta](/articulos/como-darse-de-alta-en-modernerp/).

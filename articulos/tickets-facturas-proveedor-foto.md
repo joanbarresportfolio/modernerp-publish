@@ -76,4 +76,4 @@ Quien paga, en el momento. Si lo hace la oficina al final del mes, ya no se sabe
 
 Sí. Se apuntan igual, en su obra, en cuanto llegan. Así lo gastado de cada obra está al día.
 
-Te lo dejamos funcionando: [regístrate](/articulos/como-darse-de-alta-en-modernerp/) y elige tu cita. Sin coste para los 15 primeros clientes, mientras queden plazas.
+Regístrate y pruébalo gratis un mes, sin tarjeta (planes Fotos y Básico). Con una configuración guiada, paso a paso. [Cómo darse de alta](/articulos/como-darse-de-alta-en-modernerp/).

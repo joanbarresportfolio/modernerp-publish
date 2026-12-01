@@ -2,7 +2,7 @@
 titulo: Verifactu: ¿2027 o 2028? Ya es oficial: octubre de 2028
 descripcion: Verifactu será obligatorio desde el 6 de octubre de 2028, para sociedades y autónomos. Qué cambia en una empresa de reformas y qué conviene hacer ya.
 fecha: 2026-10-18
-actualizado: 2026-11-28 08:00
+actualizado: 2026-12-01 18:00
 autor: Equipo de ModernERP
 slug: verifactu-2027-o-2028
 etiquetas: [Verifactu, Facturas]
@@ -65,7 +65,7 @@ En la factura se ve si ya se ha enviado a Hacienda y si la ha aceptado, la huell
 <!-- B -->
 **ModernERP cumple Verifactu.** Funciona en la modalidad VERI\*FACTU: subes tu certificado digital una vez y cada factura se envía sola a Hacienda al momento, con su código QR. [Ver la declaración responsable](https://erp.modern-erp.es/declaracion-responsable)
 
-Ya puedes empezar a facturar con Verifactu, antes de que sea obligatorio. Te lo dejamos funcionando: [regístrate](/articulos/como-darse-de-alta-en-modernerp/) y elige tu cita. Sin coste para los 15 primeros clientes, mientras queden plazas.
+Ya puedes empezar a facturar con Verifactu, antes de que sea obligatorio. Regístrate y pruébalo gratis un mes, sin tarjeta (planes Fotos y Básico). Con una configuración guiada, paso a paso. [Cómo darse de alta](/articulos/como-darse-de-alta-en-modernerp/).
 <!-- /B -->
 
 ## Fuentes

@@ -2,6 +2,7 @@
 titulo: Excel o programa de presupuestos: cuándo se queda corto el Excel
 descripcion: Excel sirve para empezar a presupuestar reformas. Las seis señales de que se te ha quedado corto y cómo cambiar a un programa sin perder tus precios.
 fecha: 2026-10-18
+actualizado: 2026-12-01 18:00
 autor: Joan Barres Sabater
 autor_cargo: fundador de ModernERP
 autor_url: https://modern-erp.es/articulos/sobre-joan/
@@ -66,5 +67,5 @@ En ModernERP, cada obra suma lo que se gasta de verdad (material, horas de tu ge
 Si quieres ver cómo se hace un presupuesto por partidas, tienes la guía paso a paso en [cómo hacer un presupuesto de reforma por partidas](/articulos/presupuesto-reforma-por-partidas/).
 
 <!-- B -->
-ModernERP tiene un mes de prueba gratis, sin tarjeta y sin permanencia. Tus clientes, proveedores, empleados y precios se pasan desde tus Excel con la importación, que te avisa de los errores antes de guardar. El plan Básico cuesta 39 € al mes, con el IVA incluido. Mira los [planes y precios](/#precios) o [pide tu demo](/#demo).
+ModernERP tiene un mes de prueba gratis, sin tarjeta y sin permanencia. Tus clientes, proveedores, empleados y precios se pasan desde tus Excel con la importación, que te avisa de los errores antes de guardar. El plan Básico cuesta 39 € al mes, con el IVA incluido. Mira los [planes y precios](/#precios) o [regístrate y pruébalo gratis un mes](/articulos/como-darse-de-alta-en-modernerp/), sin tarjeta (planes Fotos y Básico).
 <!-- /B -->

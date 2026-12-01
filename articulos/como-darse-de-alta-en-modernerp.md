@@ -2,7 +2,7 @@
 titulo: Cómo darte de alta en ModernERP y empezar, paso a paso
 descripcion: Regístrate en un minuto, confirma tu email y deja tu empresa lista con la configuración guiada. Prueba gratis un mes, sin tarjeta ni permanencia.
 fecha: 2026-10-27
-actualizado: 2026-11-28 08:00
+actualizado: 2026-12-01 18:00
 autor: Equipo de ModernERP
 slug: como-darse-de-alta-en-modernerp
 etiquetas: [Empezar, Prueba gratis, Configuración, Importar datos]
@@ -58,7 +58,7 @@ Al final hay una pregunta sencilla para comprobar que no eres un robot y dos cas
 | Fotos | Autónomos e instaladores que quieren tener al día facturas, gastos y fichajes | Fotos de facturas y tickets, facturas con Verifactu, fichajes desde el móvil y resumen de lo que entra y lo que sale. 3 personas | 19 €/mes, IVA incluido |
 | Básico | La empresa de reformas que quiere llevarlo todo | Todo lo del Fotos, más presupuestos por partidas, obras con su coste y margen, trabajos extra, planning, compras, subcontratas, documentos, cobros y pagos e informes. 5 personas | 39 €/mes, IVA incluido |
 
-Si haces presupuestos y quieres saber cuánto ganas en cada obra, prueba el **Básico**. El plan **Completo** (79 €/mes, IVA incluido), con el asistente de IA, no tiene prueba gratis: te lo enseñamos en una demo de 20 minutos por videollamada. Todos los planes están en la [tabla de precios](/#precios).
+Si haces presupuestos y quieres saber cuánto ganas en cada obra, prueba el **Básico**. El plan **Completo** (79 €/mes, IVA incluido), con el asistente de IA, no tiene prueba gratis: prueba el Básico y, al contratar, elige el Completo. Todos los planes están en la [tabla de precios](/#precios).
 
 ## Paso 2: confirma tu email
 
@@ -148,7 +148,7 @@ No. La prueba es gratis, sin tarjeta ni permanencia. Solo pagas si decides segui
 
 ### ¿Puedo probar el plan Completo?
 
-El Completo no tiene prueba gratis, porque incluye el asistente de IA. Te lo enseñamos en una demo de 20 minutos. Lo que sí tienes en cualquier plan es la IA de la configuración guiada.
+El Completo no tiene prueba gratis, porque incluye el asistente de IA: prueba el Básico y, al contratar, elige el Completo. Lo que sí tienes en cualquier plan es la IA de la configuración guiada.
 
 ### ¿Necesito el certificado digital para probarlo?
 
