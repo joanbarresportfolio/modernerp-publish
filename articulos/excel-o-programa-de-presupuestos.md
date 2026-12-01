@@ -3,14 +3,12 @@ titulo: Excel o programa de presupuestos: cuándo se queda corto el Excel
 descripcion: Excel sirve para empezar a presupuestar reformas. Las seis señales de que se te ha quedado corto y cómo cambiar a un programa sin perder tus precios.
 fecha: 2026-10-18
 actualizado: 2026-12-01 18:00
-autor: Joan Barres Sabater
-autor_cargo: fundador de ModernERP
-autor_url: https://modern-erp.es/articulos/sobre-joan/
+autor: Equipo de ModernERP
 slug: excel-o-programa-de-presupuestos
 etiquetas: [Presupuestos, Excel, Obras]
 imagen: imagenes/control-costes-obras-modernerp-v2.webp
 imagen_alt: Pantalla de control de costes de ModernERP con las obras de mejor y peor margen, de una empresa de ejemplo.
-metodo: Redactado con ayuda de inteligencia artificial y revisado por Joan Barres Sabater, fundador de ModernERP. Datos de ejemplo en las capturas.
+metodo: Redactado con ayuda de inteligencia artificial por el equipo de ModernERP.
 ---
 
 **Excel sirve para presupuestar reformas mientras haces pocos presupuestos, los haces tú solo y no necesitas saber cuánto llevas gastado en cada obra.** Se queda corto cuando empiezas a perder tiempo copiando precios, versiones y datos de un archivo a otro, o cuando terminas una obra sin saber si has ganado dinero con ella.
